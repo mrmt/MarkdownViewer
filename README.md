@@ -33,6 +33,9 @@ brew install xcodegen
 xcodegen generate
 ```
 
+CI は XcodeGen **2.49.1** に固定して生成結果を照合する (`.github/workflows/swift.yml`)。
+バージョンが異なると pbxproj に差分が出る場合があるため、ローカルも同じバージョンを使うこと。
+
 バージョン番号は `project.yml` の `MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` が唯一の管理箇所
 (Info.plist はビルド設定変数を参照)。変更後に `xcodegen generate` を実行すること。
 
